@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Model Compare Studio</title><link rel="stylesheet" href="style.css">
+<script type="module" src="ui.mjs"></script></head>
+<body><main>
+<header><b><i>◩</i> Model Compare Studio</b><span id="mode"></span><button id="lang">RU</button></header>
+<h1 data-ru="Один вопрос, разные ответы">One prompt, different answers</h1>
+<p id="hint"></p>
+<section id="live" hidden>
+<div class="line"><b data-ru="Модели для чата">Chat models</b><button id="catalog" data-ru="Загрузить список моделей">Load model IDs</button></div>
+<datalist id="models"></datalist>
+<div class="fields"><input list="models" placeholder="Model ID A" maxlength="80" aria-label="Model A"><input list="models" placeholder="Model ID B" maxlength="80" aria-label="Model B"><input list="models" placeholder="Model ID C (optional)" maxlength="80" aria-label="Model C"></div>
+<label for="question" data-ru="Ваш вопрос">Your prompt</label>
+<textarea id="question" rows="3" maxlength="10000"></textarea>
+<label><input type="checkbox" id="confirm"> <span data-ru="Отправить запрос каждой модели через API429. Согласен на оплату по тарифам моделей.">Send to each model via API429. I accept usage charges for each request.</span></label>
+<button id="go" class="primary" data-ru="Сравнить ответы">Run comparison</button>
+</section>
+<p id="error" role="status"></p>
+<section id="report" hidden>
+<div class="prompt"><small data-ru="ВОПРОС">PROMPT</small><div id="prompt"></div></div>
+<div class="line"><h2 data-ru="Ответы">Responses</h2><button id="reveal"></button></div>
+<div id="cards"></div>
+<footer><button id="save" class="primary" data-ru="Скачать отчёт ↓">Export report ↓</button><button id="vote" data-ru="Для Blind Answer Lab ↓">Blind Answer Lab ↓</button><span id="note"></span></footer>
+</section>
+</main></body></html>

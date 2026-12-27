@@ -1,0 +1,38 @@
+*{box-sizing:border-box}
+body{margin:0;background:#15151a;color:#f1f1f5;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1170px;margin:auto;padding:0 30px 40px}
+header,.line,footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header{border-bottom:1px solid #38383d;padding:21px 0}
+header b,.line>:first-child{margin-right:auto}
+header b{font-size:19px;letter-spacing:-.5px}
+i{font:normal 25px system-ui;color:#bdabff;margin-right:6px}
+#mode,small{font:600 12px ui-monospace,monospace;color:#cab9ff;letter-spacing:1px}
+h1{font-size:clamp(30px,4vw,47px);letter-spacing:-.045em;line-height:1.12;margin:42px 0 12px}
+p,#note{color:#b4b4bf;margin-top:0}
+button,input,textarea{font:inherit;color:inherit;border:1px solid #474651;background:#24232a;border-radius:9px;padding:10px 14px}
+button{font-size:14px;font-weight:600;cursor:pointer}
+button:hover{border-color:#cdbaff}
+button:disabled{opacity:.45;cursor:wait}
+.primary{background:#cab9ff;color:#191329;border-color:transparent}
+.primary:hover{background:#dbceff}
+.fields,#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px}
+input,textarea{min-width:0}
+textarea{width:100%;resize:vertical}
+label{display:block;margin:15px 0 8px}
+#go{margin-top:10px}
+#live,.prompt,article{border:1px solid #383842;border-radius:16px;padding:23px;background:#1f1f25}
+#live,.prompt{margin:30px 0}
+#live .line{margin-bottom:14px}
+.prompt{background:linear-gradient(110deg,#302944,#24232e);border-color:#4e426b}
+#prompt{font-size:clamp(17px,2vw,21px);margin-top:10px;max-width:920px}
+#prompt,article{white-space:pre-wrap;overflow-wrap:anywhere}
+article{display:flex;flex-direction:column;min-height:225px}
+article b{color:#c2adff;font-size:18px}
+article:nth-child(2) b{color:#83d9c6}
+article:nth-child(3) b{color:#f6bc80}
+article div{margin:18px 0;color:#e5e4ea;line-height:1.64}
+article small{margin-top:auto;letter-spacing:0;color:#aaaab6}
+footer{margin-top:22px}
+#note{font-size:13px}
+#error{color:#ffbd94}
+@media(max-width:600px){main{padding:0 16px 20px}header{gap:8px}header b{width:100%}h1{margin-top:28px}.line{margin:14px 0}h2{margin:0}article{min-height:0}}

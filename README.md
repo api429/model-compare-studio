@@ -14,7 +14,7 @@ Download and extract this repository. In its directory run **node server.mjs** a
 
 1. Supply **API429_API_KEY** in the server environment through your secret manager. Keep it out of prompts, files and command history. Run **node server.mjs --live** on your own trusted computer.
 2. Open the printed URL. Enter two or three distinct chat model IDs or load suggestions from the API. Some catalog entries cannot answer text prompts.
-3. Try “Explain a 429 error to a customer in two sentences.” Review your model choices and prices before confirming. Run once. Each selected model receives a separate, potentially billable [Chat Completions request](https://api429.com/en/docs/api-reference/chat-completions).
+3. Try “Explain a 429 error to a customer in two sentences.” Review your model choices and prices before confirming. Run once. Each selected model receives a separate, potentially billable [Chat Completions request](https://api429.com/en/docs/api-reference/chat-completions?utm_source=github&utm_medium=referral&utm_campaign=model-compare-studio&utm_content=en).
 4. Export before starting another run. With exactly two successful responses, export a case for [Blind Answer Lab](https://github.com/api429/blind-answer-lab). Both exports include the original prompt and model names. Hiding names here keeps the input order. Use the lab for randomized voting.
 
 ## Boundaries
